@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Lumina Todo | Elegant Task Manager with Themes</title>
+    <link rel="stylesheet" href="To-Do.css">
+
+</head>
+
+<body>
+
+    <div class="todo-card">
+        <div class="header">
+            <div class="title-section">
+                <h1>
+                    <span>✦</span> Lumina
+                </h1>
+                <div style="display: flex; gap: 12px; align-items: center;">
+                    <div class="stats" id="taskStats">0 tasks</div>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Dark/Light mode">
+                        <span id="themeIcon">🌙</span>
+                        <span id="themeText">Dark</span>
+                    </button>
+                </div>
+            </div>
+            <div class="input-section">
+                <input type="text" id="taskInput" placeholder="Write a new task ..." autocomplete="off">
+                <button id="addBtn">+ Add task</button>
+            </div>
+        </div>
+
+        <div class="filter-bar">
+            <div class="filter-group">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="active">Active</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+            <button class="clear-btn" id="clearCompletedBtn">✓ Clear completed</button>
+        </div>
+
+        <div class="todo-list-container">
+            <ul class="todo-list" id="todoList">
+                <li class="empty-message">🌱 Start your journey — add a meaningful task</li>
+            </ul>
+        </div>
+        <div class="footer-note">
+            ⚡ Click checkbox to toggle &nbsp;|&nbsp; 🧹 Delete single task &nbsp;|&nbsp; 🎨 Dark/Light mode
+        </div>
+    </div>
+
+    <script src="To-Do.js"></script>
+</body>
+
+</html>
